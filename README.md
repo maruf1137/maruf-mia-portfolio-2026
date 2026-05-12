@@ -1,2 +1,3 @@
-# maruf-mia-portfolio-2026
-Modern Awwwards-inspired personal portfolio for Maruf Mia - Built with Next.js 15, Framer Motion &amp; GSAP
+# Maruf Mia Portfolio 2026
+
+Awwwards-inspired modern personal portfolio built with Next.js 15, TypeScript, Framer Motion, and more.
